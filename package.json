@@ -1,0 +1,11 @@
+{
+  "name": "u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one tight Bitcoin forecast to /output/entry.txt: where BTC stands, the drivers that matter, and a Christmas Day 2026 price call with range",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
